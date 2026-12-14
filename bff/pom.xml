@@ -69,14 +69,14 @@
         <dependency>
             <groupId>com.google.auth</groupId>
             <artifactId>google-auth-library-oauth2-http</artifactId>
-            <version>1.55.0</version>
+            <version>1.59.0</version>
         </dependency>
         <dependency>
             <!-- google-auth-library-oauth2-http does NOT pull this transitively;
                  GoogleIdTokenVerifier + GoogleIdToken live here. -->
             <groupId>com.google.oauth-client</groupId>
             <artifactId>google-oauth-client</artifactId>
-            <version>1.39.0</version>
+            <version>1.40.0</version>
         </dependency>
         <dependency>
             <!-- google-oauth-client depends on google-http-client but NOT on
@@ -84,7 +84,7 @@
                  and GsonFactory. -->
             <groupId>com.google.api-client</groupId>
             <artifactId>google-api-client</artifactId>
-            <version>2.9.2</version>
+            <version>2.9.4</version>
         </dependency>
 
         <!-- BFF session JWT signing (HS256) used to be implemented via
